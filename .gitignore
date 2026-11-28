@@ -1,3 +1,4 @@
+HELP.md
 target/
 pom.xml.tag
 pom.xml.releaseBackup
@@ -9,9 +10,39 @@ buildNumber.properties
 .mvn/timing.properties
 # https://maven.apache.org/tools/wrapper/#Usage_with_or_without_Binary_JAR
 .mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.mvn/
+.gitattributes
 
+### STS ###
+.apt_generated
+.classpath
+.factorypath
 # Eclipse m2e generated files
 # Eclipse Core
 .project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
