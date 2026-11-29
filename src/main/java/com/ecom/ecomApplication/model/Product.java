@@ -1,4 +1,4 @@
-package com.ecom.ecomApplication.controller;
+package com.ecom.ecomApplication.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
