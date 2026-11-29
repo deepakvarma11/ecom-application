@@ -4,6 +4,7 @@ import com.ecom.ecomApplication.dto.ProductRequest;
 import com.ecom.ecomApplication.dto.ProductResponse;
 import com.ecom.ecomApplication.model.Product;
 import com.ecom.ecomApplication.repository.ProductRepository;
+import org.jspecify.annotations.Nullable;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -71,5 +72,10 @@ public class ProductService {
                     productRepository.save(product);
                     return true;
                 }).orElse(false);
+    }
+
+    public List<ProductResponse> searchProducts(String product) {
+        return productRepository.searchProducts(product)
+                .stream().map(this::mapToProductResponse).toList();
     }
 }
